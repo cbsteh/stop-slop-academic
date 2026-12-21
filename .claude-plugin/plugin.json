@@ -1,0 +1,13 @@
+{
+  "name": "stop-slop-academic",
+  "version": "1.0.0",
+  "description": "Detect and rewrite AI-sounding prose in academic, scientific and technical writing: hedge-stacking, hollow transitions, AI vocabulary, inflated significance, vague attribution, nominalization and filler.",
+  "author": {
+    "name": "cbsteh",
+    "url": "https://github.com/cbsteh"
+  },
+  "homepage": "https://github.com/cbsteh/stop-slop-academic",
+  "repository": "https://github.com/cbsteh/stop-slop-academic",
+  "license": "MIT",
+  "keywords": ["academic-writing", "scientific-writing", "editing", "ai-prose"]
+}

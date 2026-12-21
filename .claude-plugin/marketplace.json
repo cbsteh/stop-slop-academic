@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "stop-slop-academic",
+  "description": "Marketplace for the stop-slop-academic plugin.",
+  "owner": {
+    "name": "cbsteh",
+    "url": "https://github.com/cbsteh"
+  },
+  "plugins": [
+    {
+      "name": "stop-slop-academic",
+      "description": "Detect and rewrite AI-sounding prose in academic, scientific and technical writing.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
